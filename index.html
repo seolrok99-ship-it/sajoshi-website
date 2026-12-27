@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S.A. JOSHI — Bridge, Building & Industrial Painting Contractors</title>
+  <style>
+    :root {
+      --navy: #0f2342;
+      --navy-dark: #09162b;
+      --navy-light: #1a3663;
+      --orange: #d97724;
+      --orange-hover: #b85f14;
+      --bg: #ffffff;
+      --bg-alt: #f4f6f9;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background-color: var(--navy-dark);
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      padding: 0.5rem 0;
+      border-bottom: 2px solid var(--orange);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .top-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .top-bar a:hover {
+      color: var(--orange);
+    }
+
+    /* Header */
+    .site-header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.06);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 58px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--orange);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    .nav-cta {
+      background: var(--navy);
+      color: #ffffff !important;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+    }
+
+    .nav-cta:hover {
+      background: var(--orange) !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 65%, var(--navy-light) 100%);
+      color: #ffffff;
+      padding: 5rem 0 5.5rem;
+      overflow: hidden;
+    }
+
+    .hero-bg-svg {
+      position: absolute;
+      right: -2%;
+      bottom: -6%;
+      width: 640px;
+      max-width: 92%;
+      opacity: 0.11;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(217, 119, 36, 0.2);
+      border: 1px solid var(--orange);
+      color: #fed7aa;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1.15;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 span {
+      color: #fbbf24;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: #e2e8f0;
+      margin-bottom: 2rem;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(217, 119, 36, 0.35);
+    }
+
+    .btn-orange:hover {
+      background: var(--orange-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1.5px solid rgba(255, 255, 255, 0.6);
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .btn-outline:hover {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1.05rem;
+    }
+
+    .trust-item span {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: 4.5rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-eyebrow {
+      color: var(--orange);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Services Cards */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 10px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 16px rgba(15, 35, 66, 0.04);
+      transition: transform 0.2s ease, border-top-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      border-top-color: var(--orange);
+    }
+
+    .service-num {
+      display: inline-block;
+      background: var(--bg-alt);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* About & Leadership */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .about-text h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-top: 1.25rem;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .feature-list li {
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .feature-list li::before {
+      content: "✓";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(217, 119, 36, 0.15);
+      color: var(--orange);
+      font-weight: 800;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .leader-box {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 2rem;
+      border-bottom: 5px solid var(--orange);
+      box-shadow: 0 10px 28px rgba(15, 35, 66, 0.14);
+    }
+
+    .leader-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.35rem;
+      margin-bottom: 1.25rem;
+      color: #fbbf24;
+    }
+
+    .leader-item {
+      padding: 0.9rem 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .leader-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .leader-role {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fdba74;
+      font-weight: 700;
+    }
+
+    .leader-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 0.15rem 0;
+    }
+
+    .leader-loc {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    .gst-badge {
+      margin-top: 1.25rem;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-family: monospace;
+      color: #e2e8f0;
+    }
+
+    /* Contact & Offices */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .contact-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      font-size: 1.15rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .contact-card p, .contact-card a {
+      color: var(--muted);
+      font-size: 0.96rem;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .contact-card a {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .contact-card a:hover {
+      color: var(--orange);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      padding: 2.5rem 0 1.75rem;
+      border-top: 4px solid var(--orange);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .footer-copy {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #94a3b8;
+      padding-top: 1.25rem;
+    }
+
+    @media (max-width: 820px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    /* =====================================================================
+       REFERENCE-INSPIRED CHRISTMAS & NEW YEAR OVERLAY (Pure CSS & SVG)
+       Original website structure, text, colors, and layout are untouched.
+    ===================================================================== */
+
+    /* Side Pine Branch Framing (Left & Right edges, matching both refs) */
+    .ref-pine-frame {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 240px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9997;
+      filter: drop-shadow(0 6px 14px rgba(9, 22, 43, 0.32));
+    }
+    .ref-pine-frame.left  { left: -8px; }
+    .ref-pine-frame.right { right: -8px; transform: scaleX(-1); }
+
+    /* Top Corner Rich Poinsettia & Holly Clusters (from ref 1) */
+    .ref-corner-cluster {
+      position: fixed;
+      top: -6px;
+      width: 230px;
+      height: 165px;
+      pointer-events: none;
+      z-index: 9998;
+      filter: drop-shadow(0 6px 12px rgba(9, 22, 43, 0.35));
+    }
+    .ref-corner-cluster.left  { left: -6px; }
+    .ref-corner-cluster.right { right: -6px; transform: scaleX(-1); }
+
+    /* Top Center Double Golden Bells with Holly & Red Berry (from ref 2) */
+    .ref-center-bells {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 112px;
+      height: 92px;
+      pointer-events: none;
+      z-index: 9999;
+      transform-origin: top center;
+      filter: drop-shadow(0 6px 12px rgba(9, 22, 43, 0.35));
+      animation: refBellSwing 4.2s ease-in-out infinite;
+    }
+
+    @keyframes refBellSwing {
+      0%, 100% { transform: translateX(-50%) rotate(-3deg); }
+      50%      { transform: translateX(-50%) rotate(3deg); }
+    }
+
+    /* Hanging Curved Fairy Lights Garland across top edge */
+    .ref-garland {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 68px;
+      pointer-events: none;
+      z-index: 9996;
+    }
+    .ref-garland svg {
+      width: 100%;
+      height: 68px;
+      display: block;
+    }
+    .ref-bulb {
+      animation: refBulbTwinkle 1.9s ease-in-out infinite alternate;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .ref-bulb.b1 { animation-delay: 0s; }
+    .ref-bulb.b2 { animation-delay: 0.4s; }
+    .ref-bulb.b3 { animation-delay: 0.8s; }
+    .ref-bulb.b4 { animation-delay: 1.2s; }
+
+    @keyframes refBulbTwinkle {
+      0%   { opacity: 1;    transform: scale(1.15); }
+      100% { opacity: 0.65; transform: scale(0.92); }
+    }
+
+    /* Floating Gold Snowflakes & Bokeh Snow (Prominent at start, lighter after ~3.5s) */
+    .ref-snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9995;
+      overflow: hidden;
+      animation: refSnowFade 4s ease-out forwards;
+    }
+
+    @keyframes refSnowFade {
+      0%   { opacity: 1; }
+      72%  { opacity: 0.96; }
+      100% { opacity: 0.40; }
+    }
+
+    .ref-flake {
+      position: fixed;
+      top: -10vh;
+      color: #ffffff;
+      text-shadow:
+        0 0 8px rgba(255, 255, 255, 0.95),
+        0 0 14px rgba(186, 230, 253, 0.85),
+        0 1px 4px rgba(9, 22, 43, 0.45);
+      user-select: none;
+      animation: refFall linear infinite;
+    }
+    .ref-flake.gold {
+      color: #fde68a;
+      text-shadow:
+        0 0 8px rgba(251, 191, 36, 0.9),
+        0 1px 3px rgba(9, 22, 43, 0.45);
+    }
+
+    @keyframes refFall {
+      0%   { transform: translateY(-8vh) translateX(0) rotate(0deg); opacity: 0.98; }
+      50%  { transform: translateY(50vh) translateX(20px) rotate(180deg); opacity: 0.92; }
+      100% { transform: translateY(112vh) translateX(-16px) rotate(360deg); opacity: 0.25; }
+    }
+
+    .ref-flake:nth-child(1)  { left: 4%;  font-size: 1.55rem; animation-duration: 9.2s;  animation-delay: 0s; }
+    .ref-flake:nth-child(2)  { left: 10%; font-size: 1.15rem; animation-duration: 12.2s; animation-delay: 0.4s; }
+    .ref-flake:nth-child(3)  { left: 17%; font-size: 1.7rem;  animation-duration: 10.6s; animation-delay: 0.9s; }
+    .ref-flake:nth-child(4)  { left: 24%; font-size: 1.25rem; animation-duration: 13.1s; animation-delay: 0.2s; }
+    .ref-flake:nth-child(5)  { left: 32%; font-size: 1.5rem;  animation-duration: 11.2s; animation-delay: 1.1s; }
+    .ref-flake:nth-child(6)  { left: 40%; font-size: 1.05rem; animation-duration: 14.0s; animation-delay: 0.6s; }
+    .ref-flake:nth-child(7)  { left: 48%; font-size: 1.65rem; animation-duration: 10.2s; animation-delay: 1.3s; }
+    .ref-flake:nth-child(8)  { left: 56%; font-size: 1.15rem; animation-duration: 12.6s; animation-delay: 0.1s; }
+    .ref-flake:nth-child(9)  { left: 64%; font-size: 1.6rem;  animation-duration: 11.4s; animation-delay: 0.8s; }
+    .ref-flake:nth-child(10) { left: 72%; font-size: 1.2rem;  animation-duration: 13.4s; animation-delay: 0.5s; }
+    .ref-flake:nth-child(11) { left: 79%; font-size: 1.7rem;  animation-duration: 9.8s;  animation-delay: 1.2s; }
+    .ref-flake:nth-child(12) { left: 86%; font-size: 1.15rem; animation-duration: 12.8s; animation-delay: 0.3s; }
+    .ref-flake:nth-child(13) { left: 93%; font-size: 1.5rem;  animation-duration: 10.8s; animation-delay: 1.5s; }
+    .ref-flake:nth-child(14) { left: 14%; font-size: 1.4rem;  animation-duration: 14.5s; animation-delay: 2.0s; }
+    .ref-flake:nth-child(15) { left: 52%; font-size: 1.35rem; animation-duration: 15.0s; animation-delay: 1.7s; }
+    .ref-flake:nth-child(16) { left: 83%; font-size: 1.45rem; animation-duration: 11.8s; animation-delay: 2.2s; }
+
+    /* Responsive sizing on smaller screens so content stays fully readable */
+    @media (max-width: 900px) {
+      .ref-pine-frame     { width: 110px; opacity: 0.88; }
+      .ref-corner-cluster { width: 135px; height: 96px; }
+      .ref-center-bells   { width: 78px;  height: 64px; }
+      .ref-garland, .ref-garland svg { height: 48px; }
+    }
+    @media (max-width: 520px) {
+      .ref-pine-frame     { width: 72px;  opacity: 0.78; }
+      .ref-corner-cluster { width: 100px; height: 74px; }
+      .ref-center-bells   { width: 64px;  height: 52px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Shared SVG gradients & glow filter -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="refGlow" x="-150%" y="-150%" width="400%" height="400%">
+        <feGaussianBlur stdDeviation="4.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <linearGradient id="refGoldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="40%" stop-color="#fbbf24"/>
+        <stop offset="80%" stop-color="#d97706"/>
+        <stop offset="100%" stop-color="#92400e"/>
+      </linearGradient>
+      <radialGradient id="refRedBauble" cx="35%" cy="30%" r="65%">
+        <stop offset="0%" stop-color="#fca5a5"/>
+        <stop offset="40%" stop-color="#dc2626"/>
+        <stop offset="100%" stop-color="#7f1d1d"/>
+      </radialGradient>
+      <radialGradient id="refGoldBauble" cx="35%" cy="30%" r="65%">
+        <stop offset="0%" stop-color="#fef9c3"/>
+        <stop offset="45%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#92400e"/>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <!-- Hanging Curved Fairy Lights Garland -->
+  <div class="ref-garland" aria-hidden="true">
+    <svg viewBox="0 0 1440 68" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,8 Q180,52 360,10 Q540,52 720,10 Q900,52 1080,10 Q1260,52 1440,8" stroke="#14532d" stroke-width="3" fill="none"/>
+      <line x1="90" y1="26" x2="90" y2="38" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b1" cx="90" cy="42" r="5.5" fill="#fde047" filter="url(#refGlow)"/>
+      <line x1="180" y1="30" x2="180" y2="48" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b2" cx="180" cy="52" r="6" fill="#ef4444" filter="url(#refGlow)"/>
+      <line x1="270" y1="26" x2="270" y2="38" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b3" cx="270" cy="42" r="5.5" fill="#fef08a" filter="url(#refGlow)"/>
+
+      <line x1="450" y1="26" x2="450" y2="40" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b4" cx="450" cy="44" r="6" fill="#22c55e" filter="url(#refGlow)"/>
+      <line x1="540" y1="30" x2="540" y2="50" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b1" cx="540" cy="54" r="6.5" fill="#fbbf24" filter="url(#refGlow)"/>
+
+      <line x1="900" y1="30" x2="900" y2="50" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b2" cx="900" cy="54" r="6.5" fill="#fbbf24" filter="url(#refGlow)"/>
+      <line x1="990" y1="26" x2="990" y2="40" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b3" cx="990" cy="44" r="6" fill="#ef4444" filter="url(#refGlow)"/>
+
+      <line x1="1170" y1="26" x2="1170" y2="38" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b4" cx="1170" cy="42" r="5.5" fill="#22c55e" filter="url(#refGlow)"/>
+      <line x1="1260" y1="30" x2="1260" y2="48" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b1" cx="1260" cy="52" r="6" fill="#ef4444" filter="url(#refGlow)"/>
+      <line x1="1350" y1="26" x2="1350" y2="38" stroke="#1f2937" stroke-width="1.4"/>
+      <circle class="ref-bulb b2" cx="1350" cy="42" r="5.5" fill="#fde047" filter="url(#refGlow)"/>
+    </svg>
+  </div>
+
+  <!-- Left & Right Full-Edge Pine Branch Framing (Frosted Blue-Green + Ornaments, ref 2 style) -->
+  <svg class="ref-pine-frame left" viewBox="0 0 240 800" preserveAspectRatio="xMinYMin slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Upper-left frosted pine branch -->
+    <g stroke-linecap="round">
+      <path d="M-10,190 Q70,150 145,110" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M20,174 L5,120 M20,174 L48,118 M48,160 L34,102 M48,160 L78,105 M78,144 L66,86 M78,144 L112,92 M108,128 L98,74 M108,128 L142,82" stroke="#3b6e84" stroke-width="4"/>
+      <path d="M22,174 L42,228 M50,160 L74,212 M80,144 L106,192 M110,128 L138,168" stroke="#6497ad" stroke-width="3.6"/>
+      <path d="M36,166 L26,110 M64,152 L60,94 M94,136 L96,80 M122,120 L132,74" stroke="#8bbad0" stroke-width="2.6"/>
+    </g>
+    <!-- Mid-left pine branch with 3D Gold Star (ref 2 style) -->
+    <g stroke-linecap="round">
+      <path d="M-10,410 Q60,385 130,350" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M18,400 L6,342 M18,400 L46,346 M46,388 L36,330 M46,388 L78,334 M76,374 L68,318 M76,374 L108,324 M104,360 L102,306 M104,360 L136,318" stroke="#166534" stroke-width="4"/>
+      <path d="M20,400 L42,456 M48,388 L74,442 M78,374 L106,422 M106,360 L132,402" stroke="#15803d" stroke-width="3.6"/>
+      <path d="M34,394 L30,336 M62,380 L64,324 M92,366 L96,314" stroke="#86efac" stroke-width="2.2" opacity="0.65"/>
+    </g>
+    <!-- 3D Faceted Gold Star -->
+    <g transform="translate(52,378)">
+      <polygon points="0,-24 6,-7 24,-7 10,4 15,22 0,11 -15,22 -10,4 -24,-7 -6,-7" fill="url(#refGoldGrad)" stroke="#92400e" stroke-width="1"/>
+      <polygon points="0,-24 6,-7 0,0" fill="#fef9c3" opacity="0.75"/>
+      <polygon points="24,-7 10,4 0,0" fill="#d97706" opacity="0.65"/>
+      <polygon points="15,22 0,11 0,0" fill="#92400e" opacity="0.65"/>
+    </g>
+    <!-- Lower-left frosted pine branch with Red Glossy Baubles -->
+    <g stroke-linecap="round">
+      <path d="M-10,640 Q70,610 155,580" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M20,628 L10,568 M20,628 L52,572 M50,616 L40,556 M50,616 L84,562 M82,604 L74,544 M82,604 L118,552 M114,592 L112,534 M114,592 L148,546" stroke="#3b6e84" stroke-width="4.2"/>
+      <path d="M24,628 L46,690 M54,616 L80,676 M86,604 L114,658 M116,592 L144,638" stroke="#6497ad" stroke-width="3.6"/>
+      <path d="M38,622 L32,562 M68,610 L68,550 M100,598 L102,540" stroke="#bae6fd" stroke-width="2.4" opacity="0.7"/>
+    </g>
+    <!-- Glossy Red Baubles & Gold Bauble -->
+    <circle cx="88" cy="182" r="11" fill="url(#refRedBauble)"/>
+    <circle cx="42" cy="596" r="12" fill="url(#refRedBauble)"/>
+    <circle cx="104" cy="638" r="10" fill="url(#refGoldBauble)"/>
+    <circle cx="28" cy="708" r="11" fill="url(#refRedBauble)"/>
+  </svg>
+
+  <svg class="ref-pine-frame right" viewBox="0 0 240 800" preserveAspectRatio="xMinYMin slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g stroke-linecap="round">
+      <path d="M-10,190 Q70,150 145,110" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M20,174 L5,120 M20,174 L48,118 M48,160 L34,102 M48,160 L78,105 M78,144 L66,86 M78,144 L112,92 M108,128 L98,74 M108,128 L142,82" stroke="#3b6e84" stroke-width="4"/>
+      <path d="M22,174 L42,228 M50,160 L74,212 M80,144 L106,192 M110,128 L138,168" stroke="#6497ad" stroke-width="3.6"/>
+      <path d="M36,166 L26,110 M64,152 L60,94 M94,136 L96,80 M122,120 L132,74" stroke="#8bbad0" stroke-width="2.6"/>
+    </g>
+    <g stroke-linecap="round">
+      <path d="M-10,410 Q60,385 130,350" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M18,400 L6,342 M18,400 L46,346 M46,388 L36,330 M46,388 L78,334 M76,374 L68,318 M76,374 L108,324 M104,360 L102,306 M104,360 L136,318" stroke="#166534" stroke-width="4"/>
+      <path d="M20,400 L42,456 M48,388 L74,442 M78,374 L106,422 M106,360 L132,402" stroke="#15803d" stroke-width="3.6"/>
+      <path d="M34,394 L30,336 M62,380 L64,324 M92,366 L96,314" stroke="#86efac" stroke-width="2.2" opacity="0.65"/>
+    </g>
+    <g transform="translate(52,378)">
+      <polygon points="0,-24 6,-7 24,-7 10,4 15,22 0,11 -15,22 -10,4 -24,-7 -6,-7" fill="url(#refGoldGrad)" stroke="#92400e" stroke-width="1"/>
+      <polygon points="0,-24 6,-7 0,0" fill="#fef9c3" opacity="0.75"/>
+      <polygon points="24,-7 10,4 0,0" fill="#d97706" opacity="0.65"/>
+      <polygon points="15,22 0,11 0,0" fill="#92400e" opacity="0.65"/>
+    </g>
+    <g stroke-linecap="round">
+      <path d="M-10,640 Q70,610 155,580" stroke="#5b3a29" stroke-width="5"/>
+      <path d="M20,628 L10,568 M20,628 L52,572 M50,616 L40,556 M50,616 L84,562 M82,604 L74,544 M82,604 L118,552 M114,592 L112,534 M114,592 L148,546" stroke="#3b6e84" stroke-width="4.2"/>
+      <path d="M24,628 L46,690 M54,616 L80,676 M86,604 L114,658 M116,592 L144,638" stroke="#6497ad" stroke-width="3.6"/>
+      <path d="M38,622 L32,562 M68,610 L68,550 M100,598 L102,540" stroke="#bae6fd" stroke-width="2.4" opacity="0.7"/>
+    </g>
+    <circle cx="88" cy="182" r="11" fill="url(#refRedBauble)"/>
+    <circle cx="42" cy="596" r="12" fill="url(#refRedBauble)"/>
+    <circle cx="104" cy="638" r="10" fill="url(#refGoldBauble)"/>
+    <circle cx="28" cy="708" r="11" fill="url(#refRedBauble)"/>
+  </svg>
+
+  <!-- Top Left & Right Poinsettia, Holly Leaves & Hanging Gold Bauble Clusters (ref 1 style) -->
+  <svg class="ref-corner-cluster left" viewBox="0 0 230 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Evergreen needles radiating from corner -->
+    <g stroke="#166534" stroke-width="3.2" stroke-linecap="round">
+      <line x1="10" y1="8" x2="180" y2="28"/>
+      <line x1="10" y1="8" x2="155" y2="62"/>
+      <line x1="10" y1="8" x2="120" y2="96"/>
+      <line x1="10" y1="8" x2="72" y2="128"/>
+    </g>
+    <g stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" opacity="0.6">
+      <line x1="40" y1="12" x2="195" y2="16"/>
+      <line x1="30" y1="22" x2="170" y2="54"/>
+      <line x1="20" y1="34" x2="132" y2="88"/>
+    </g>
+    <!-- Hanging Gold Bauble -->
+    <line x1="138" y1="0" x2="138" y2="62" stroke="#fbbf24" stroke-width="1.8"/>
+    <rect x="132" y="60" width="12" height="6" rx="1.5" fill="#d97706"/>
+    <circle cx="138" cy="84" r="19" fill="url(#refGoldBauble)" stroke="#b45309" stroke-width="1"/>
+    <path d="M126,75 Q132,68 140,70" stroke="#fef9c3" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <!-- Red Poinsettia Flower -->
+    <g transform="translate(46,48)">
+      <path d="M0,-38 Q12,-18 0,0 Q-12,-18 0,-38 Z" fill="#dc2626"/>
+      <path d="M0,38 Q12,18 0,0 Q-12,18 0,38 Z" fill="#dc2626"/>
+      <path d="M-38,0 Q-18,12 0,0 Q-18,-12 -38,0 Z" fill="#b91c1c"/>
+      <path d="M38,0 Q18,12 0,0 Q18,-12 38,0 Z" fill="#ef4444"/>
+      <path d="M-26,-26 Q-6,-18 0,0 Q-18,-6 -26,-26 Z" fill="#ef4444"/>
+      <path d="M26,-26 Q18,-6 0,0 Q6,-18 26,-26 Z" fill="#b91c1c"/>
+      <path d="M-26,26 Q-18,6 0,0 Q-6,18 -26,26 Z" fill="#b91c1c"/>
+      <path d="M26,26 Q6,18 0,0 Q18,6 26,26 Z" fill="#dc2626"/>
+      <!-- Center golden stamens -->
+      <circle cx="0" cy="0" r="6" fill="#fbbf24"/>
+      <circle cx="-3" cy="-2" r="2" fill="#fef08a"/>
+      <circle cx="3" cy="2" r="2" fill="#fde047"/>
+    </g>
+    <!-- Red Holly Berries -->
+    <circle cx="94" cy="26" r="5" fill="#dc2626"/>
+    <circle cx="104" cy="30" r="4.5" fill="#ef4444"/>
+    <circle cx="98" cy="37" r="4.5" fill="#b91c1c"/>
+  </svg>
+
+  <svg class="ref-corner-cluster right" viewBox="0 0 230 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g stroke="#166534" stroke-width="3.2" stroke-linecap="round">
+      <line x1="10" y1="8" x2="180" y2="28"/>
+      <line x1="10" y1="8" x2="155" y2="62"/>
+      <line x1="10" y1="8" x2="120" y2="96"/>
+      <line x1="10" y1="8" x2="72" y2="128"/>
+    </g>
+    <g stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" opacity="0.6">
+      <line x1="40" y1="12" x2="195" y2="16"/>
+      <line x1="30" y1="22" x2="170" y2="54"/>
+      <line x1="20" y1="34" x2="132" y2="88"/>
+    </g>
+    <line x1="138" y1="0" x2="138" y2="62" stroke="#fbbf24" stroke-width="1.8"/>
+    <rect x="132" y="60" width="12" height="6" rx="1.5" fill="#d97706"/>
+    <circle cx="138" cy="84" r="19" fill="url(#refGoldBauble)" stroke="#b45309" stroke-width="1"/>
+    <path d="M126,75 Q132,68 140,70" stroke="#fef9c3" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <g transform="translate(46,48)">
+      <path d="M0,-38 Q12,-18 0,0 Q-12,-18 0,-38 Z" fill="#dc2626"/>
+      <path d="M0,38 Q12,18 0,0 Q-12,18 0,38 Z" fill="#dc2626"/>
+      <path d="M-38,0 Q-18,12 0,0 Q-18,-12 -38,0 Z" fill="#b91c1c"/>
+      <path d="M38,0 Q18,12 0,0 Q18,-12 38,0 Z" fill="#ef4444"/>
+      <path d="M-26,-26 Q-6,-18 0,0 Q-18,-6 -26,-26 Z" fill="#ef4444"/>
+      <path d="M26,-26 Q18,-6 0,0 Q6,-18 26,-26 Z" fill="#b91c1c"/>
+      <path d="M-26,26 Q-18,6 0,0 Q-6,18 -26,26 Z" fill="#b91c1c"/>
+      <path d="M26,26 Q6,18 0,0 Q18,6 26,26 Z" fill="#dc2626"/>
+      <circle cx="0" cy="0" r="6" fill="#fbbf24"/>
+      <circle cx="-3" cy="-2" r="2" fill="#fef08a"/>
+      <circle cx="3" cy="2" r="2" fill="#fde047"/>
+    </g>
+    <circle cx="94" cy="26" r="5" fill="#dc2626"/>
+    <circle cx="104" cy="30" r="4.5" fill="#ef4444"/>
+    <circle cx="98" cy="37" r="4.5" fill="#b91c1c"/>
+  </svg>
+
+  <!-- Top Center Double Golden Bells with Holly Leaves & Red Berry (ref 2 centerpiece) -->
+  <svg class="ref-center-bells" viewBox="0 0 120 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Holly Leaves -->
+    <path d="M60,26 C42,6 22,12 16,24 C28,28 42,30 60,30 Z" fill="#15803d" stroke="#14532d" stroke-width="1"/>
+    <path d="M60,26 C78,6 98,12 104,24 C92,28 78,30 60,30 Z" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+    <!-- Hanging Golden Bells -->
+    <g transform="translate(45,42) rotate(-22)">
+      <path d="M0,0 C-14,0 -18,16 -20,28 C-21,34 -25,37 -25,40 L25,40 C25,37 21,34 20,28 C18,16 14,0 0,0 Z" fill="url(#refGoldGrad)" stroke="#78350f" stroke-width="1.3"/>
+      <ellipse cx="0" cy="40" rx="25" ry="4" fill="#b45309"/>
+      <circle cx="0" cy="45" r="5.5" fill="#fde047" stroke="#92400e" stroke-width="1"/>
+      <path d="M-8,8 C-11,16 -12,24 -13,30" stroke="#fef9c3" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+    </g>
+    <g transform="translate(75,42) rotate(22)">
+      <path d="M0,0 C-14,0 -18,16 -20,28 C-21,34 -25,37 -25,40 L25,40 C25,37 21,34 20,28 C18,16 14,0 0,0 Z" fill="url(#refGoldGrad)" stroke="#78350f" stroke-width="1.3"/>
+      <ellipse cx="0" cy="40" rx="25" ry="4" fill="#b45309"/>
+      <circle cx="0" cy="45" r="5.5" fill="#fde047" stroke="#92400e" stroke-width="1"/>
+      <path d="M-8,8 C-11,16 -12,24 -13,30" stroke="#fef9c3" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+    </g>
+    <!-- Red Center Holly Berries -->
+    <circle cx="60" cy="28" r="7.5" fill="url(#refRedBauble)" stroke="#991b1b" stroke-width="1"/>
+    <circle cx="53" cy="34" r="5" fill="#dc2626"/>
+    <circle cx="67" cy="34" r="5" fill="#ef4444"/>
+  </svg>
+
+  <!-- Noticeable Initial Snowfall (White + Gold) that softens after ~3.5 seconds -->
+  <div class="ref-snow-layer" aria-hidden="true">
+    <div class="ref-flake">❄</div>
+    <div class="ref-flake gold">❅</div>
+    <div class="ref-flake">❆</div>
+    <div class="ref-flake">❄</div>
+    <div class="ref-flake gold">❅</div>
+    <div class="ref-flake">❆</div>
+    <div class="ref-flake">❄</div>
+    <div class="ref-flake">❅</div>
+    <div class="ref-flake gold">❆</div>
+    <div class="ref-flake">❄</div>
+    <div class="ref-flake">❅</div>
+    <div class="ref-flake gold">❆</div>
+    <div class="ref-flake">❄</div>
+    <div class="ref-flake">❅</div>
+    <div class="ref-flake">❆</div>
+    <div class="ref-flake gold">❄</div>
+  </div>
+
+
+  <!-- Top Contact Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Vadodara &amp; Gandhinagar, Gujarat | GSTIN: 24FXLPA9296R1ZF</span>
+      <span>
+        Call: <a href="tel:+919227081959">+91 92270 81959</a> / <a href="tel:+916377926079">+91 63779 26079</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <!-- Authentic S.A. JOSHI Suspension Bridge Emblem -->
+        <svg class="brand-icon" viewBox="0 0 240 175" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="S.A. JOSHI Bridge Logo">
+          <!-- Distant left tower -->
+          <path d="M18 82 L24 80 L24 126 L18 128 Z" fill="#0f2342"/>
+          <path d="M30 80 L35 78 L35 124 L30 126 Z" fill="#0f2342"/>
+          <rect x="22" y="92" width="10" height="4" transform="skewY(-14)" fill="#0f2342"/>
+
+          <!-- Main foreground tower (left-center) -->
+          <path d="M74 20 C74 17 82 17 82 20 L82 138 L74 139 Z" fill="#0f2342"/>
+          <path d="M95 16 C95 13 103 13 103 16 L103 134 L95 135 Z" fill="#0f2342"/>
+          <!-- Upper & lower crossbeams on main tower -->
+          <path d="M78 46 L99 42 L99 51 L78 55 Z" fill="#0f2342"/>
+          <path d="M78 82 L99 78 L99 87 L78 91 Z" fill="#0f2342"/>
+          <!-- Tower base pier -->
+          <path d="M68 134 L110 127 L110 137 L68 144 Z" fill="#0f2342"/>
+
+          <!-- Far right tower in perspective -->
+          <path d="M184 56 L190 55 L190 118 L184 119 Z" fill="#0f2342"/>
+          <path d="M198 54 L203 53 L203 116 L198 117 Z" fill="#0f2342"/>
+          <path d="M188 74 L200 72 L200 77 L188 79 Z" fill="#0f2342"/>
+
+          <!-- Sweeping main suspension cables -->
+          <path d="M8 94 Q46 58 78 24" stroke="#0f2342" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+          <path d="M78 24 Q132 104 188 58" stroke="#0f2342" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M188 58 Q212 42 232 26" stroke="#0f2342" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+          <!-- Secondary parallel cable -->
+          <path d="M12 104 Q48 70 80 34" stroke="#0f2342" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M80 34 Q134 110 190 65" stroke="#0f2342" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+
+          <!-- Vertical suspender cables -->
+          <line x1="26" y1="76" x2="26" y2="122" stroke="#0f2342" stroke-width="2"/>
+          <line x1="40" y1="62" x2="40" y2="119" stroke="#0f2342" stroke-width="2"/>
+          <line x1="54" y1="47" x2="54" y2="116" stroke="#0f2342" stroke-width="2"/>
+          <line x1="66" y1="35" x2="66" y2="113" stroke="#0f2342" stroke-width="2"/>
+
+          <line x1="112" y1="64" x2="112" y2="115" stroke="#0f2342" stroke-width="2.2"/>
+          <line x1="126" y1="77" x2="126" y2="113" stroke="#0f2342" stroke-width="2.2"/>
+          <line x1="140" y1="84" x2="140" y2="110" stroke="#0f2342" stroke-width="2"/>
+          <line x1="154" y1="84" x2="154" y2="108" stroke="#0f2342" stroke-width="2"/>
+          <line x1="168" y1="76" x2="168" y2="105" stroke="#0f2342" stroke-width="1.8"/>
+
+          <!-- Main bridge roadway deck -->
+          <path d="M6 128 L234 94 L234 103 L6 140 Z" fill="#0f2342"/>
+          <!-- Deck guard rail / underside accent -->
+          <path d="M6 141 L234 104" stroke="#d97724" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">S.A. JOSHI</span>
+          <span class="brand-sub">Colour &amp; Coating Contractors</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Locations</a>
+        <a href="tel:+919227081959" class="nav-cta">Request Contract Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <svg class="hero-bg-svg" viewBox="0 0 240 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18 82 L24 80 L24 126 L18 128 Z" fill="#ffffff"/>
+      <path d="M30 80 L35 78 L35 124 L30 126 Z" fill="#ffffff"/>
+      <path d="M74 20 C74 17 82 17 82 20 L82 138 L74 139 Z" fill="#ffffff"/>
+      <path d="M95 16 C95 13 103 13 103 16 L103 134 L95 135 Z" fill="#ffffff"/>
+      <path d="M78 46 L99 42 L99 51 L78 55 Z" fill="#ffffff"/>
+      <path d="M78 82 L99 78 L99 87 L78 91 Z" fill="#ffffff"/>
+      <path d="M68 134 L110 127 L110 137 L68 144 Z" fill="#ffffff"/>
+      <path d="M8 94 Q46 58 78 24" stroke="#ffffff" stroke-width="4.5" fill="none"/>
+      <path d="M78 24 Q132 104 188 58" stroke="#ffffff" stroke-width="5" fill="none"/>
+      <path d="M188 58 Q212 42 232 26" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+      <path d="M6 128 L234 94 L234 103 L6 140 Z" fill="#ffffff"/>
+    </svg>
+
+    <div class="container hero-content">
+      <div class="hero-badge">Infrastructure, Commercial &amp; Industrial Painting Contracts</div>
+      <h1>Bridge, Building &amp; Under-Bridge <span>Epoxy &amp; Texture</span> Specialists</h1>
+      <p>
+        S.A. JOSHI executes large-scale painting, protective epoxy coating, and exterior texture contracts across Gujarat with strict safety compliance, durable finishes, and on-time delivery.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:+919227081959" class="btn btn-orange">Call for Contract Inquiry: 92270 81959</a>
+        <a href="https://wa.me/919227081959" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <strong>Bridge &amp; Flyover Contracts</strong>
+        <span>Specialized Under-Bridge &amp; Pier Coatings</span>
+      </div>
+      <div class="trust-item">
+        <strong>Registered Contractor</strong>
+        <span>GSTIN: 24FXLPA9296R1ZF</span>
+      </div>
+      <div class="trust-item">
+        <strong>Gujarat Operations</strong>
+        <span>Offices in Vadodara &amp; Gandhinagar</span>
+      </div>
+      <div class="trust-item">
+        <strong>Turnkey Execution</strong>
+        <span>Surface Prep, Scaffolding &amp; Finish</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Our Contract Expertise</div>
+        <h2>Specialized Painting &amp; Protective Coating Services</h2>
+        <p>We undertake government, infrastructure, commercial, and residential contracts with high-grade industrial materials and skilled application teams.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-num">01</span>
+          <h3>Bridge &amp; Under-Bridge Painting</h3>
+          <p>Weather-resistant protective coatings for flyovers, highway bridges, girders, pillars, and under-bridge concrete/steel structures built to withstand heavy traffic and monsoon conditions.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-num">02</span>
+          <h3>Industrial Epoxy Colour &amp; Coatings</h3>
+          <p>High-durability epoxy floor and structural coatings offering chemical resistance, anti-corrosion protection, and long-lasting finish for plants, warehouses, and infrastructure sites.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-num">03</span>
+          <h3>Exterior &amp; Interior Texture Paint</h3>
+          <p>Architectural texture finishes and crack-bridging exterior coatings for commercial complexes, institutional buildings, and large residential projects.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-num">04</span>
+          <h3>Complete Building Painting Contracts</h3>
+          <p>End-to-end repainting and fresh project contracts including surface cleaning, primer sealing, waterproofing coats, and multi-coat exterior/interior painting.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Leadership -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="section-eyebrow">About S.A. JOSHI</div>
+        <h2>Trusted Colour Contractors Across Gujarat</h2>
+        <p>
+          <strong>S.A. JOSHI</strong> is a dedicated painting and protective coating contracting firm serving infrastructure developers, civil contractors, commercial properties, and housing societies across Vadodara, Gandhinagar, and surrounding regions.
+        </p>
+        <p>
+          From high-elevation bridge spans and under-bridge epoxy applications to modern building textures, our team manages manpower, safety gear, surface preparation, and quality inspection from start to handover.
+        </p>
+        <ul class="feature-list">
+          <li>Experienced workforce for bridge, height &amp; civil site contracts</li>
+          <li>Genuine branded epoxy, primer, and weather-shield materials</li>
+          <li>Transparent measurement, quotation &amp; GST billing</li>
+        </ul>
+      </div>
+
+      <aside class="leader-box">
+        <h3>Leadership &amp; Registration</h3>
+        <div class="leader-item">
+          <div class="leader-role">Founder</div>
+          <div class="leader-name">Joshi Amitkumar Kailashprasad</div>
+          <div class="leader-loc">Gandhinagar, Gujarat</div>
+        </div>
+        <div class="leader-item">
+          <div class="leader-role">Proprietor</div>
+          <div class="leader-name">Joshi Sanidhya Amitkumar</div>
+          <div class="leader-loc">Chhani, Vadodara &amp; Gandhinagar, Gujarat</div>
+        </div>
+        <div class="gst-badge">
+          GSTIN: 24FXLPA9296R1ZF
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Get In Touch</div>
+        <h2>Discuss Your Next Painting Contract</h2>
+        <p>Contact us directly for site visits, tender inquiries, rate quotations, and contract schedules.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Direct Phone &amp; WhatsApp</h3>
+          <p>Speak directly with our team for contract estimates:</p>
+          <a href="tel:+919227081959">+91 92270 81959</a>
+          <a href="tel:+916377926079">+91 63779 26079</a>
+        </div>
+
+        <div class="contact-card">
+          <h3>Email Inquiries</h3>
+          <p>Send BOQs, tender details, or project specifications:</p>
+          <a href="mailto:sajoshicolours@gmail.com">sajoshicolours@gmail.com</a>
+        </div>
+
+        <div class="contact-card">
+          <h3>Vadodara Office</h3>
+          <p>H-10, Madhav Park Society,<br>Chhani, Vadodara - 391740,<br>Gujarat, India</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Gandhinagar Branch</h3>
+          <p>Gandhinagar,<br>Gujarat, India</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">S.A. JOSHI</div>
+          <div style="font-size: 0.88rem; color: #fdba74;">Bridge and Building &amp; Under Bridge Epoxy Colour, Texture Paint</div>
+        </div>
+        <div style="font-size: 0.9rem;">
+          GSTIN: 24FXLPA9296R1ZF | Vadodara &amp; Gandhinagar
+        </div>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="year"></span> S.A. JOSHI. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
